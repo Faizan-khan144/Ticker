@@ -78,6 +78,13 @@ npx oxlint src    # lint
 
 Node 20+ recommended.
 
+## Usage
+
+1. Open the dashboard — prices start streaming from Binance over a WebSocket.
+2. Pick a market from the pair list to load its candles, order book depth and heatmap.
+3. Star a pair to add it to the watchlist; the list persists between visits.
+4. Use the timeframe controls to move between short and long views. If the socket drops, the status line says so and reconnects on its own.
+
 ## How the data flows
 
 1. `store/market.ts` fetches `/api/v3/ticker/24hr`, then opens one combined stream:
